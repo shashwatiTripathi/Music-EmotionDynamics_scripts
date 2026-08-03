@@ -1,0 +1,10 @@
+behaviourAnalysis_preprocessing.m is the main script for processing the behavioural data. It calls the following helper functions:
+
+behavProcess.m
+binarizeAcc.m
+calcKinematics.m
+calcLatency.m
+distFeat_Exact.m
+timepointCalc.m
+
+Ensure all files are in the same directory (or on the MATLAB path) before running the main script.
