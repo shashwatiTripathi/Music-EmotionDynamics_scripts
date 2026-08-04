@@ -5,7 +5,7 @@ This repository contains the analysis scripts accompanying the manuscript:
 
 ## Repository structure
 
-- **Behaviour/** – MATLAB scripts for behavioural preprocessing and analysis and python script for associated figure generation.
+- **behaviour/** – MATLAB scripts for behavioural preprocessing and analysis and python script for associated figure generation.
 - **fMRI/** – Python scripts for fMRI denoising and GLM analysis.
 
 ## Data availability
