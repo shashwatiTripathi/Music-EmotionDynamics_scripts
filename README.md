@@ -11,4 +11,4 @@ This repository contains the analysis scripts accompanying the manuscript:
 ## Data availability
 
 The imaging and behavioural data are hosted on OpenNeuro.
-The OpenNeuro dataset is currently private and will be made publicly available upon publication. 
+
